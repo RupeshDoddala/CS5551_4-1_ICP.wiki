@@ -1,0 +1,37 @@
+**Name :** Rupesh Sai Ram Doddala
+
+**Class Id :** 10
+
+**Team Id :** 4-2
+
+**Professor:** Dr Yugyung (Yugi) LEE
+
+**TA:** P. Ruthvic, N. Bharghavi, G. Sravani
+
+
+As part of the ICP_4 I have implemented a Android application using Translate API. The artifacts as follows.
+
+**Given API:** https://translate.yandex.net/api/v1.5/tr.json/translate?key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e.c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&text=hello&lang=en-es&[format=plain]&[options=1]&[callback=set]
+
+**Approach:**
+Initially I have understood the source code given in the class. Then changed the login credentials and added spinner to activity. and a sign out button. I have used the Hash map to store the language and its code and got the codes into the list and retried to the xml file by using the given API have given the out put. 
+
+![login page](https://github.com/RupeshDoddala/CS5551_4-1_ICP/blob/master/ICP4/Screenshot%20(26).png)
+
+The above screen shot demonstrates the out of the login page and I have shown the credentials given by me in the application. After checking the credentials it will be redirected to the translate page.
+
+![output 1](https://github.com/RupeshDoddala/CS5551_4-1_ICP/blob/master/ICP4/Screenshot%20(27).png)
+
+The above screen shot demonstrates the spinner and the list of languages.
+
+![output2](https://github.com/RupeshDoddala/CS5551_4-1_ICP/blob/master/ICP4/Screenshot%20(28).png)
+
+The above 
+
+
+
+
+
+
+
+
